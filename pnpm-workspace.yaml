@@ -1,5 +1,4 @@
 packages:
-  - tsconfig
   - apps/*
   - services/*
   - packages/*

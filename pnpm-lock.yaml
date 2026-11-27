@@ -204,7 +204,7 @@ importers:
         specifier: ^2.11.13
         version: 2.11.13
 
-  tsconfig: {}
+  packages/tsconfig: {}
 
 packages:
 
